@@ -1,10 +1,10 @@
-### Hola, soy Jonás Garra 👋
+### Hola, soy Jonás Garra
 
 Desarrollador de software enfocado en construir herramientas prácticas: desde **aplicaciones de escritorio y control de hardware en Windows (`.NET / C#`)** hasta **backend ligero e IA *self-hosted* (`Python / FastAPI / Docker`)** en hardware modesto.
 
 ---
 
-### 🚀 Proyectos destacados
+### Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
@@ -13,7 +13,7 @@ Desarrollador de software enfocado en construir herramientas prácticas: desde *
 
 ---
 
-### 🛠️ Stack principal
+### Stack principal
 
 - **Sistemas & Backend:** `C#` · `.NET 10` · `Python` · `FastAPI` · `Go` · `SQLite`
 - **Frontend:** `WPF` · `HTML` · `CSS` · `JavaScript`
@@ -21,6 +21,6 @@ Desarrollador de software enfocado en construir herramientas prácticas: desde *
 
 ---
 
-### 🔭 En qué estoy trabajando ahora
+### En qué estoy trabajando ahora
 - Evolucionando **[Kikos AI](https://github.com/jonasGarra/kikos-ai)** con streaming SSE, tests automatizados y CI.
 - Mejorando **[Céfiro](https://github.com/jonasGarra/Cefiro)** y explorando nuevas utilidades de monitorización para Windows y Linux.
